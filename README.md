@@ -3,7 +3,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rashmi-pathak-3a1a77240)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rashmi-Pathak)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rashmipathak2006@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://rashmi-pathak-kappa.vercel.app/).
+[![Portfolio](https://img.shields.io/badge/Portfolio-EA4335?)](https://rashmi-pathak-kappa.vercel.app/).
 
 I'm a third-year **B.Tech Information Technology student** at the Xavier Institute of Engineering, Mumbai. I enjoy transforming ideas into deployed, practical products across **machine learning, full-stack development, AI systems, fintech, and data engineering**.
 
